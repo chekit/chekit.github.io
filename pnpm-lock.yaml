@@ -19,11 +19,11 @@ importers:
         version: 0.4.4
     devDependencies:
       '@types/node':
-        specifier: ^26.6.6
-        version: 26.6.6
+        specifier: ^26.6.11
+        version: 26.6.11
       '@vituum/vite-plugin-pug':
         specifier: ^2.0.0
-        version: 2.0.1(@types/node@26.6.6)(sass-embedded@1.107.1)(sass@1.107.1)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.1)(sass@1.107.1))
+        version: 2.0.1(@types/node@26.6.11)(sass-embedded@1.107.1)(sass@1.107.1)(vite@8.3.5(@types/node@26.6.11)(sass-embedded@1.107.1)(sass@1.107.1))
       eslint:
         specifier: ^10.14.0
         version: 10.14.0(supports-color@8.1.1)
@@ -44,7 +44,7 @@ importers:
         version: 8.75.0(eslint@10.14.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       vite:
         specifier: ^8.3.5
-        version: 8.3.5(@types/node@26.6.6)(sass-embedded@1.107.1)(sass@1.107.1)
+        version: 8.3.5(@types/node@26.6.11)(sass-embedded@1.107.1)(sass@1.107.1)
       vite-plugin-pug:
         specifier: ^0.4.1
         version: 0.4.1
@@ -332,8 +332,8 @@ packages:
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
 
-  '@types/node@26.6.6':
-    resolution: {integrity: sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog==}
+  '@types/node@26.6.11':
+    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
 
   '@typescript-eslint/eslint-plugin@8.75.0':
     resolution: {integrity: sha512-v5P+L8ewNJEfnuJ7wxiSeBGsMc+iExY2nqAk5Yc57VPWBtZTh6PpNvnUlZ+KqqeWGPKjOe6S+aHkZVePCzrA/Q==}
@@ -1535,7 +1535,7 @@ snapshots:
 
   '@types/json-schema@7.0.15': {}
 
-  '@types/node@26.6.6':
+  '@types/node@26.6.11':
     dependencies:
       undici-types: 8.9.0
 
@@ -1634,11 +1634,11 @@ snapshots:
       '@typescript-eslint/types': 8.75.0
       eslint-visitor-keys: 5.0.1
 
-  '@vituum/vite-plugin-pug@2.0.1(@types/node@26.6.6)(sass-embedded@1.107.1)(sass@1.107.1)(vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.1)(sass@1.107.1))':
+  '@vituum/vite-plugin-pug@2.0.1(@types/node@26.6.11)(sass-embedded@1.107.1)(sass@1.107.1)(vite@8.3.5(@types/node@26.6.11)(sass-embedded@1.107.1)(sass@1.107.1))':
     dependencies:
       pug: 3.0.3
-      vite: 8.3.5(@types/node@26.6.6)(sass-embedded@1.107.1)(sass@1.107.1)
-      vituum: 2.0.1(@types/node@26.6.6)(sass-embedded@1.107.1)(sass@1.107.1)
+      vite: 8.3.5(@types/node@26.6.11)(sass-embedded@1.107.1)(sass@1.107.1)
+      vituum: 2.0.1(@types/node@26.6.11)(sass-embedded@1.107.1)(sass@1.107.1)
     transitivePeerDependencies:
       - '@types/node'
       - '@vitejs/devtools'
@@ -2460,7 +2460,7 @@ snapshots:
       picocolors: 1.1.1
       pug: 3.0.3
 
-  vite@8.3.5(@types/node@26.6.6)(sass-embedded@1.107.1)(sass@1.107.1):
+  vite@8.3.5(@types/node@26.6.11)(sass-embedded@1.107.1)(sass@1.107.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -2468,17 +2468,17 @@ snapshots:
       rolldown: 1.2.16
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
       fsevents: 2.3.3
       sass: 1.107.1
       sass-embedded: 1.107.1
 
-  vituum@2.0.1(@types/node@26.6.6)(sass-embedded@1.107.1)(sass@1.107.1):
+  vituum@2.0.1(@types/node@26.6.11)(sass-embedded@1.107.1)(sass@1.107.1):
     dependencies:
       chokidar: 5.0.0
       picomatch: 4.0.4
       tinyglobby: 0.2.16
-      vite: 8.3.5(@types/node@26.6.6)(sass-embedded@1.107.1)(sass@1.107.1)
+      vite: 8.3.5(@types/node@26.6.11)(sass-embedded@1.107.1)(sass@1.107.1)
     transitivePeerDependencies:
       - '@types/node'
       - '@vitejs/devtools'
